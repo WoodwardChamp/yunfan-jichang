@@ -92,3 +92,13 @@
 
 搜索组合：云帆、yunfan、yfgo、云帆机场、云帆加速、机场测评2026、REALITY机场、代理订阅、云帆入口、云帆注册、云帆测速
 </details>
+
+---
+
+## 同账号延伸阅读
+
+按预算、套餐规模和使用场景，可继续对照同账号的三份机场指南：
+
+- [秒连云](https://github.com/WoodwardChamp/miaolianyun-jichang)：查看秒连云套餐与使用边界。
+- [MESL](https://github.com/WoodwardChamp/46-mesl-jichang)：查看 MESL 套餐与线路选择。
+- [三毛机场 2.0](https://github.com/WoodwardChamp/sanmao-jichang)：查看三毛机场 2.0 轻量套餐选择。
